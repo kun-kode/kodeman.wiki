@@ -1,1 +1,1 @@
-Welcome to the KodeMan wiki!
+# Welcome to the KodeMan wiki!
