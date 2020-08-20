@@ -76,10 +76,10 @@ My example: C:/Users/Kun/Downloads/kodepas/bin
 - For Linux, type to ~/.bashrc this line:
 <br>
 
-`export PATH=$PATH:#path to kodepas/bin
+`export PATH=$PATH:#path to kodepas/bin`
 <br>
 
-Example: `export PATH=$PATH:/home/kun/kodepas/bin'
+Example: `export PATH=$PATH:/home/kun/kodepas/bin`
 <br>
 
 You also need to install `wget`, `curl`, `nodejs`, `ttf-opensans`, `zip`, `unzip` for Linux distributions
