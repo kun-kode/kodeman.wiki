@@ -9,7 +9,7 @@
 **Warning: KodeMan will work only on 64 bit OS, the 32 bit OS will no longer support by Windows and some common Linux distributions**
 <br>
  
-_First: Download KodeMan from GitHub, Google Drive_
+### _First: Download KodeMan from GitHub, Google Drive_
 <br>
 
 Well, this is the **important step**, you must clone our repository from GitHub. Also, you can find our stable version or build some testing and older version with some custom features.
@@ -18,7 +18,7 @@ Well, this is the **important step**, you must clone our repository from GitHub.
 We wouldn't recommend you download KodeMan from untrusted sites. You can download KodeMan from [KodeLang](https://kodelang.dev/) or from [KodeMan homepage](http://kodeman.cf)
 <br>
 
-_Second: Download Java SE Development Kit 11 or newer_
+### _Second: Download Java SE Development Kit 11 or newer_
 <br>
 
 KodeMan requires you the Java SE Development Kit 11 or newer version to execute KodeMan correctly, because KodeMan is written from Java with more than 70%, 30% left is command files. 
@@ -55,7 +55,7 @@ For example, I use Oracle JDK 11 at /home/kun/JSE-11, so these lines will be:
 
 `export PATH=$PATH:$JAVA_HOME/bin`
 
-_Third: Clone KodePas_
+### _Third: Clone KodePas_
 <br>
 
 You must clone KodePas from GitHub server, the newest version (I guess you need to clone it when it is stable) or download ZIP package from GitHub. 
@@ -82,5 +82,5 @@ My example: C:/Users/Kun/Downloads/kodepas/bin
 Example: `export PATH=$PATH:/home/kun/kodepas/bin`
 <br>
 
-You also need to install `wget`, `curl`, `nodejs`, `ttf-opensans`, `zip`, `unzip` for Linux distributions
+**You also need to install `wget`, `curl`, `nodejs`, `ttf-opensans`, `zip`, `unzip` for Linux distributions**
 </html>
