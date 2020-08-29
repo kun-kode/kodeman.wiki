@@ -12,6 +12,8 @@ Free Pascal Compiler 3.04 or newer (`fpc`)
 <br>
 cURL (`curl`)
 <br>
+UXTerm (`xterm`) (sorry if it is not displayed in the software)
+<br>
 WGet (`wget`)
 <br>
 ZIP Tools (`zip`, `unzip`)
